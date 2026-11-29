@@ -6,7 +6,7 @@ Golpea al mayor número de topos posibles en VR
 ## Acciones VR
 * **Posicionamiento:** Control de movimiento, aprender a moverse por el entorno VR.
 * **Agarre (Grab):** Sujeción del mazo con la mano virtual y aprender a controlarla.
-* **Coordinación ojo-mano y golpeó (Swing / Hit):** Impacto directo con el mazo sobre los topos, observar como este golpeo, los hace desaparecer y por tanto, sumar puntos.
+* **Coordinación ojo-mano y golpe :** Impacto directo con el mazo sobre los topos, observar como este golpeo, los hace desaparecer y por tanto, sumar puntos.
 
 ## Comunicación sin texto
 * **Restricciones espaciales:** El espacio está limitado por una sala cerrada donde los agujeros de los topos focalizan toda la atención en un único punto.
