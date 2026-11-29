@@ -1,5 +1,5 @@
 # Ficha de diseño — Especificación del Minijuego
-
+(El archivo tiene nombre de práctica 3 ya que la utilicé como plantilla para vr, pero corresponde a la práctica 4)
 ## Nombre mecánica
 Golpea al mayor número de topos posibles en VR
 
